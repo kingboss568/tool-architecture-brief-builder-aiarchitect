@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brief.ai-architect.com/sitemap.xml
