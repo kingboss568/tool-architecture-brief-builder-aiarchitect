@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daylight Factor Estimator | Architecture Brief Builder</title>
+<meta name="description" content="Get a quick average daylight factor estimate from glazing area, floor area, and glass transmittance.">
+<link rel="canonical" href="https://brief.ai-architect.com/tools/daylight-factor-calculator/">
+<meta name="theme-color" content="#0c2a31">
+<meta name="author" content="ai-architect.com">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Architecture Brief Builder">
+<meta property="og:title" content="Daylight Factor Estimator">
+<meta property="og:description" content="Get a quick average daylight factor estimate from glazing area, floor area, and glass transmittance.">
+<meta property="og:url" content="https://brief.ai-architect.com/tools/daylight-factor-calculator/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f7d8c'/%3E%3Cpath d='M8 22 L16 8 L24 22 Z' fill='none' stroke='white' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cline x1='12' y1='22' x2='20' y2='22' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E">
+<meta name="google-adsense-account" content="ca-pub-0268893833921284">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0268893833921284" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Daylight Factor Estimator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every tool here runs entirely in your browser at no cost, with copy, save, and export actions."}},{"@type":"Question","name":"How accurate are the results?","acceptedAnswer":{"@type":"Answer","text":"They use transparent, industry-standard formulas for early planning. Always confirm with a qualified professional before construction."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"Locally, in your browser's storage. We never send your inputs to a server."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a><header class="topbar">
+  <a class="brand" href="/"><span class="brand-mark">AB</span><span>Architecture Brief Builder<small>by ai-architect.com</small></span></a>
+  <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+  <nav class="nav" id="primaryNav" aria-label="Primary">
+    <a href="/tool/">Brief builder</a>
+    <a href="/tools/">Tools</a>
+    <a href="/guides/">Guides</a>
+    <a href="/library/">Library</a>
+    <a href="/plans/">Plans</a>
+    <a class="cta" href="/tool/">Open builder</a>
+  </nav>
+</header><main id="main"><section class="app-grid"><nav class="side-nav" aria-label="App sections"><span class="group-label">Workspace</span><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg><span>Dashboard</span></a><a href="/tool/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6"/></svg><span>Brief builder</span></a><a href="/workspace/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><span>Saved projects</span></a><a href="/templates/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><span>Templates</span></a><a href="/reports/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 13h6M9 17h6M9 9h1M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg><span>Reports</span></a><span class="group-label">Toolkit</span><a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7h6M9 11h.01M13 11h.01M9 15h.01M13 15h.01M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/></svg><span>All calculators</span></a><a href="/library/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/></svg><span>Reference library</span></a><a href="/checklists/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Checklists</span></a><a href="/integrations/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5M9 8V2M15 8V2M18 8H6v4a6 6 0 0 0 12 0z"/></svg><span>Integrations</span></a><a href="/settings/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-2.82 1.17V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 8 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 8.4a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9z"/></svg><span>Settings</span></a></nav><div class="workspace-main"><div class="breadcrumbs"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span>Daylight Factor Estimator</div><div class="page-title-panel"><p class="eyebrow">Performance & compliance</p><h1>Daylight Factor Estimator</h1><p class="lede">Get a quick average daylight factor estimate from glazing area, floor area, and glass transmittance.</p><div class="title-art">
+<svg viewBox="0 0 220 160" aria-hidden="true">
+  <defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f7d8c" stop-opacity=".18"/><stop offset="1" stop-color="#0f7d8c" stop-opacity="0"/></linearGradient></defs>
+  <g stroke="#0f7d8c" stroke-width="1.4" fill="none" opacity=".5">
+    <path d="M20 120 L80 84 L140 120 L80 156 Z"/><path d="M20 120 V70 L80 34 L140 70 V120"/><path d="M80 34 V84 M20 70 L80 84 L140 70"/>
+  </g>
+  <circle cx="170" cy="56" r="26" fill="url(#tg)"/>
+  <g stroke="#d9812f" stroke-width="1.4" fill="none" opacity=".7"><circle cx="170" cy="56" r="18"/><path d="M170 38v36M152 56h36"/></g>
+</svg></div></div>
+<div class="ad-unit" aria-label="Advertisement">
+  <span class="ad-label">Advertisement</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0268893833921284" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+<section class="hero-tool" id="tool">
+  <div class="tool-panel">
+    <div class="panel-heading"><h2>Inputs</h2><span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7h6M9 11h.01M13 11h.01M9 15h.01M13 15h.01M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/></svg> Live result</span></div>
+    <div class="fields-grid" id="toolFields"></div>
+  </div>
+  <div class="result-panel">
+    <div class="result-toolbar"><h2>Result</h2><div class="toolbar-row">
+      <button class="button secondary sm" id="copyExport" type="button">Copy</button>
+      <button class="button secondary sm" type="button" data-save-current>Save</button>
+      <button class="button sm" type="button" data-download-current>Download JSON</button>
+    </div></div>
+    <div id="toolResult"></div>
+  </div>
+</section>
+<section class="content-band illus-feature">
+  <div><h2>How this tool helps</h2><p>Daylight Factor Estimator gives you a transparent, editable calculation you can trust for early decisions. Adjust any input and the result updates instantly — then save or export it into your wider project brief.</p>
+  <div class="action-row"><a class="button secondary sm" href="/tools/">Back to all tools</a><a class="button sm" href="/tool/">Open brief builder <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div></div>
+  <figure>
+<svg viewBox="0 0 640 240" role="img" aria-label="Daylight and section diagram">
+  <rect width="640" height="240" fill="#f4f8f9"/>
+  <g stroke="#0a5b66" stroke-width="3" fill="none"><path d="M80 200 H560 M80 200 V90 H560 V200"/></g>
+  <line x1="80" y1="90" x2="320" y2="40" stroke="#0a5b66" stroke-width="3"/><line x1="560" y1="90" x2="320" y2="40" stroke="#0a5b66" stroke-width="3"/>
+  <rect x="120" y="120" width="50" height="80" fill="none" stroke="#0f7d8c" stroke-width="2"/>
+  <g stroke="#e8a24e" stroke-width="2"><path d="M120 60 L180 130 M160 55 L220 130 M200 50 L260 135"/></g>
+  <circle cx="120" cy="50" r="20" fill="#e8a24e" opacity=".85"/>
+  <g fill="#5d6b78" font-family="Inter" font-size="12"><text x="300" y="175">Daylight penetration ≈ 2.5× window head height</text></g>
+</svg></figure>
+</section>
+<section class="content-band"><div class="section-heading"><h2>Use cases</h2><p>Designed for repeat professional workflows — not thin, throwaway content.</p></div><div class="example-grid" id="examples"></div></section>
+<div class="ad-unit" aria-label="Advertisement">
+  <span class="ad-label">Advertisement</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0268893833921284" data-ad-slot="4444444444" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+<section class="content-band"><div class="section-heading"><h2>Good to know</h2><p>Every result needs professional review before it informs a real project.</p></div><ul class="checklist" id="limits"></ul></section>
+<section class="content-band"><div class="section-heading"><h2>FAQ</h2><p>Quick answers about Daylight Factor Estimator.</p></div><div id="faq"></div></section></div></section></main><footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="/"><span class="brand-mark">AB</span><span>Architecture Brief Builder<small>by ai-architect.com</small></span></a>
+      <p>Free, browser-based planning tools for architects, designers, and clients. Build a brief, run the numbers, and keep every project local to your device.</p>
+    </div>
+    <div><h4>Product</h4><a href="/tool/">Brief builder</a><a href="/tools/">All tools</a><a href="/templates/">Templates</a><a href="/workspace/">Workspace</a><a href="/plans/">Plans</a></div>
+    <div><h4>Learn</h4><a href="/guides/">Guides</a><a href="/library/">Library</a><a href="/glossary/">Glossary</a><a href="/examples/">Examples</a><a href="/resources/">Resources</a></div>
+    <div><h4>Company</h4><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/changelog/">Changelog</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 ai-architect.com · Architecture Brief Builder. Estimates are for planning only — confirm with a qualified professional.</span>
+    <span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span>
+  </div>
+</footer>
+<script>window.SITE_CONFIG = {"title":"Daylight Factor Estimator","kind":"calculator","fields":[{"id":"glazing","label":"Glazing area (m²)","type":"number","default":6,"hint":"","step":0.1},{"id":"floor","label":"Floor area (m²)","type":"number","default":30,"hint":"","step":0.5},{"id":"transmittance","label":"Glass visible transmittance (0–1)","type":"number","default":0.7,"hint":"","step":0.01}],"data":{},"engine":{"outputs":[{"label":"Glazing-to-floor ratio","expr":"glazing/floor*100","format":"number","digits":1,"unit":"%"},{"label":"Est. average daylight factor","expr":"glazing*transmittance*0.45/floor*100","format":"number","digits":1,"unit":"%","meter":true},{"label":"Daylight rating","expr":"glazing*transmittance*0.45/floor*100","format":"number","digits":1,"unit":"% DF"}],"rules":[{"if":"glazing*transmittance*0.45/floor*100<2","text":"Below ~2% DF reads as dim — most rooms will need electric light during the day."},{"if":"glazing*transmittance*0.45/floor*100>6","text":"Above ~6% DF can mean glare and overheating; consider shading or a smaller glazing ratio."},{"text":"This is a rule-of-thumb estimate. Use a daylight simulation for compliance or detailed design."}]},"examples":[{"title":"Fast first pass","body":"Daylight Factor Estimator turns rough inputs into a structured, copy-ready result in seconds — ideal for early feasibility."},{"title":"Repeatable workflow","body":"Save the run to your local workspace and reopen it on your next visit; no account or login needed."},{"title":"Hand-off ready","body":"Copy or export the output into your brief, report, or spreadsheet, then verify against project standards."}],"faq":[{"q":"Is Daylight Factor Estimator free?","a":"Yes. Every tool here runs entirely in your browser at no cost, with copy, save, and export actions."},{"q":"How accurate are the results?","a":"They use transparent, industry-standard formulas for early planning. Always confirm with a qualified professional before construction."},{"q":"Where is my data stored?","a":"Locally, in your browser's storage. We never send your inputs to a server."}],"limits":["Outputs are planning estimates — never a substitute for stamped engineering, code review, or a builder's quote.","Confirm every figure against current local regulations, standards, and supplier pricing before you rely on it.","All data stays in your browser; nothing is uploaded. Clearing site data removes saved projects."]};</script>
+<script src="/app.js"></script>
+<script src="/saas.js"></script>
+</body>
+</html>

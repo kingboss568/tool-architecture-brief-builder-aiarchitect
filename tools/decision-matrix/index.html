@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Decision Matrix | Architecture Brief Builder</title>
+<meta name="description" content="Rank design options against weighted criteria to make a transparent, defensible choice.">
+<link rel="canonical" href="https://brief.ai-architect.com/tools/decision-matrix/">
+<meta name="theme-color" content="#0c2a31">
+<meta name="author" content="ai-architect.com">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Architecture Brief Builder">
+<meta property="og:title" content="Design Decision Matrix">
+<meta property="og:description" content="Rank design options against weighted criteria to make a transparent, defensible choice.">
+<meta property="og:url" content="https://brief.ai-architect.com/tools/decision-matrix/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f7d8c'/%3E%3Cpath d='M8 22 L16 8 L24 22 Z' fill='none' stroke='white' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cline x1='12' y1='22' x2='20' y2='22' stroke='white' stroke-width='2.4'/%3E%3C/svg%3E">
+<meta name="google-adsense-account" content="ca-pub-0268893833921284">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0268893833921284" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Design Decision Matrix free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every tool here runs entirely in your browser at no cost, with copy, save, and export actions."}},{"@type":"Question","name":"How accurate are the results?","acceptedAnswer":{"@type":"Answer","text":"They use transparent, industry-standard formulas for early planning. Always confirm with a qualified professional before construction."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"Locally, in your browser's storage. We never send your inputs to a server."}}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a><header class="topbar">
+  <a class="brand" href="/"><span class="brand-mark">AB</span><span>Architecture Brief Builder<small>by ai-architect.com</small></span></a>
+  <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+  <nav class="nav" id="primaryNav" aria-label="Primary">
+    <a href="/tool/">Brief builder</a>
+    <a href="/tools/">Tools</a>
+    <a href="/guides/">Guides</a>
+    <a href="/library/">Library</a>
+    <a href="/plans/">Plans</a>
+    <a class="cta" href="/tool/">Open builder</a>
+  </nav>
+</header><main id="main"><section class="app-grid"><nav class="side-nav" aria-label="App sections"><span class="group-label">Workspace</span><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg><span>Dashboard</span></a><a href="/tool/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6"/></svg><span>Brief builder</span></a><a href="/workspace/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><span>Saved projects</span></a><a href="/templates/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><span>Templates</span></a><a href="/reports/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 13h6M9 17h6M9 9h1M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg><span>Reports</span></a><span class="group-label">Toolkit</span><a href="/tools/" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7h6M9 11h.01M13 11h.01M9 15h.01M13 15h.01M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/></svg><span>All calculators</span></a><a href="/library/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/></svg><span>Reference library</span></a><a href="/checklists/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Checklists</span></a><a href="/integrations/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5M9 8V2M15 8V2M18 8H6v4a6 6 0 0 0 12 0z"/></svg><span>Integrations</span></a><a href="/settings/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-2.82 1.17V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 8 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 8.4a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9z"/></svg><span>Settings</span></a></nav><div class="workspace-main"><div class="breadcrumbs"><a href="/">Home</a><span>/</span><a href="/tools/">Tools</a><span>/</span>Design Decision Matrix</div><div class="page-title-panel"><p class="eyebrow">Design & documentation</p><h1>Design Decision Matrix</h1><p class="lede">Rank design options against weighted criteria to make a transparent, defensible choice.</p><div class="title-art">
+<svg viewBox="0 0 220 160" aria-hidden="true">
+  <defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f7d8c" stop-opacity=".18"/><stop offset="1" stop-color="#0f7d8c" stop-opacity="0"/></linearGradient></defs>
+  <g stroke="#0f7d8c" stroke-width="1.4" fill="none" opacity=".5">
+    <path d="M20 120 L80 84 L140 120 L80 156 Z"/><path d="M20 120 V70 L80 34 L140 70 V120"/><path d="M80 34 V84 M20 70 L80 84 L140 70"/>
+  </g>
+  <circle cx="170" cy="56" r="26" fill="url(#tg)"/>
+  <g stroke="#d9812f" stroke-width="1.4" fill="none" opacity=".7"><circle cx="170" cy="56" r="18"/><path d="M170 38v36M152 56h36"/></g>
+</svg></div></div>
+<div class="ad-unit" aria-label="Advertisement">
+  <span class="ad-label">Advertisement</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0268893833921284" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+<section class="hero-tool" id="tool">
+  <div class="tool-panel">
+    <div class="panel-heading"><h2>Inputs</h2><span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 7h6M9 11h.01M13 11h.01M9 15h.01M13 15h.01M5 3h14a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/></svg> Live result</span></div>
+    <div class="fields-grid" id="toolFields"></div>
+  </div>
+  <div class="result-panel">
+    <div class="result-toolbar"><h2>Result</h2><div class="toolbar-row">
+      <button class="button secondary sm" id="copyExport" type="button">Copy</button>
+      <button class="button secondary sm" type="button" data-save-current>Save</button>
+      <button class="button sm" type="button" data-download-current>Download JSON</button>
+    </div></div>
+    <div id="toolResult"></div>
+  </div>
+</section>
+<section class="content-band illus-feature">
+  <div><h2>How this tool helps</h2><p>Turn a gut-feel decision into a weighted, repeatable score. Edit the criteria weights in your head, score each option 1–10, and the matrix ranks them for you — perfect for client sign-off.</p>
+  <div class="action-row"><a class="button secondary sm" href="/tools/">Back to all tools</a><a class="button sm" href="/tool/">Open brief builder <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div></div>
+  <figure>
+<svg viewBox="0 0 640 220" role="img" aria-label="Five-step briefing process diagram">
+  <defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f7d8c"/><stop offset="1" stop-color="#14a0a3"/></linearGradient></defs>
+  <g transform="translate(30 70)"><rect width="104" height="80" rx="14" fill="#ffffff" stroke="#0f7d8c" stroke-width="1.6"/><circle cx="52" cy="30" r="15" fill="#e3f1f2"/><text x="52" y="35" text-anchor="middle" fill="#0a5b66" font-family="Inter" font-weight="800" font-size="14">1</text><text x="52" y="62" text-anchor="middle" fill="#14202b" font-family="Inter" font-weight="600" font-size="13">Discover</text></g><path d="M134 110 h18" stroke="#d9812f" stroke-width="2" marker-end="url(#ah)"/><g transform="translate(152 70)"><rect width="104" height="80" rx="14" fill="#ffffff" stroke="#0f7d8c" stroke-width="1.6"/><circle cx="52" cy="30" r="15" fill="#e3f1f2"/><text x="52" y="35" text-anchor="middle" fill="#0a5b66" font-family="Inter" font-weight="800" font-size="14">2</text><text x="52" y="62" text-anchor="middle" fill="#14202b" font-family="Inter" font-weight="600" font-size="13">Define</text></g><path d="M256 110 h18" stroke="#d9812f" stroke-width="2" marker-end="url(#ah)"/><g transform="translate(274 70)"><rect width="104" height="80" rx="14" fill="#ffffff" stroke="#0f7d8c" stroke-width="1.6"/><circle cx="52" cy="30" r="15" fill="#e3f1f2"/><text x="52" y="35" text-anchor="middle" fill="#0a5b66" font-family="Inter" font-weight="800" font-size="14">3</text><text x="52" y="62" text-anchor="middle" fill="#14202b" font-family="Inter" font-weight="600" font-size="13">Draft</text></g><path d="M378 110 h18" stroke="#d9812f" stroke-width="2" marker-end="url(#ah)"/><g transform="translate(396 70)"><rect width="104" height="80" rx="14" fill="#ffffff" stroke="#0f7d8c" stroke-width="1.6"/><circle cx="52" cy="30" r="15" fill="#e3f1f2"/><text x="52" y="35" text-anchor="middle" fill="#0a5b66" font-family="Inter" font-weight="800" font-size="14">4</text><text x="52" y="62" text-anchor="middle" fill="#14202b" font-family="Inter" font-weight="600" font-size="13">Review</text></g><path d="M500 110 h18" stroke="#d9812f" stroke-width="2" marker-end="url(#ah)"/><g transform="translate(518 70)"><rect width="104" height="80" rx="14" fill="url(#pg)" stroke="#0f7d8c" stroke-width="1.6"/><circle cx="52" cy="30" r="15" fill="#ffffff"/><text x="52" y="35" text-anchor="middle" fill="#0a5b66" font-family="Inter" font-weight="800" font-size="14">5</text><text x="52" y="62" text-anchor="middle" fill="#ffffff" font-family="Inter" font-weight="600" font-size="13">Issue</text></g>
+  <defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#d9812f"/></marker></defs>
+</svg></figure>
+</section>
+<section class="content-band"><div class="section-heading"><h2>Use cases</h2><p>Designed for repeat professional workflows — not thin, throwaway content.</p></div><div class="example-grid" id="examples"></div></section>
+<div class="ad-unit" aria-label="Advertisement">
+  <span class="ad-label">Advertisement</span>
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0268893833921284" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+<section class="content-band"><div class="section-heading"><h2>Good to know</h2><p>Every result needs professional review before it informs a real project.</p></div><ul class="checklist" id="limits"></ul></section>
+<section class="content-band"><div class="section-heading"><h2>FAQ</h2><p>Quick answers about Design Decision Matrix.</p></div><div id="faq"></div></section></div></section></main><footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="/"><span class="brand-mark">AB</span><span>Architecture Brief Builder<small>by ai-architect.com</small></span></a>
+      <p>Free, browser-based planning tools for architects, designers, and clients. Build a brief, run the numbers, and keep every project local to your device.</p>
+    </div>
+    <div><h4>Product</h4><a href="/tool/">Brief builder</a><a href="/tools/">All tools</a><a href="/templates/">Templates</a><a href="/workspace/">Workspace</a><a href="/plans/">Plans</a></div>
+    <div><h4>Learn</h4><a href="/guides/">Guides</a><a href="/library/">Library</a><a href="/glossary/">Glossary</a><a href="/examples/">Examples</a><a href="/resources/">Resources</a></div>
+    <div><h4>Company</h4><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/changelog/">Changelog</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 ai-architect.com · Architecture Brief Builder. Estimates are for planning only — confirm with a qualified professional.</span>
+    <span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span>
+  </div>
+</footer>
+<script>window.SITE_CONFIG = {"title":"Design Decision Matrix","kind":"matrix","fields":[{"id":"rows","label":"Options (one per line: Name, Quality 1-10, Cost 1-10, Speed 1-10)","type":"textarea","default":"Option A, 8, 6, 7\nOption B, 6, 9, 8\nOption C, 9, 5, 6","rows":6,"hint":"Higher scores are better, even for cost (10 = best value)."}],"data":{},"engine":{"weights":{"Quality":0.4,"Cost":0.3,"Speed":0.3}},"examples":[{"title":"Fast first pass","body":"Design Decision Matrix turns rough inputs into a structured, copy-ready result in seconds — ideal for early feasibility."},{"title":"Repeatable workflow","body":"Save the run to your local workspace and reopen it on your next visit; no account or login needed."},{"title":"Hand-off ready","body":"Copy or export the output into your brief, report, or spreadsheet, then verify against project standards."}],"faq":[{"q":"Is Design Decision Matrix free?","a":"Yes. Every tool here runs entirely in your browser at no cost, with copy, save, and export actions."},{"q":"How accurate are the results?","a":"They use transparent, industry-standard formulas for early planning. Always confirm with a qualified professional before construction."},{"q":"Where is my data stored?","a":"Locally, in your browser's storage. We never send your inputs to a server."}],"limits":["Outputs are planning estimates — never a substitute for stamped engineering, code review, or a builder's quote.","Confirm every figure against current local regulations, standards, and supplier pricing before you rely on it.","All data stays in your browser; nothing is uploaded. Clearing site data removes saved projects."]};</script>
+<script src="/app.js"></script>
+<script src="/saas.js"></script>
+</body>
+</html>

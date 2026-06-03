@@ -93,6 +93,22 @@
       });
     }
   });
+  // Mobile navigation toggle (present on every page)
+  document.addEventListener("click", (event) => {
+    const toggle = event.target.closest("[data-nav-toggle]");
+    if (toggle) {
+      const nav = document.getElementById("primaryNav");
+      if (nav) {
+        const open = nav.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", String(open));
+      }
+      return;
+    }
+    if (!event.target.closest(".topbar")) {
+      const nav = document.getElementById("primaryNav");
+      if (nav && nav.classList.contains("open")) nav.classList.remove("open");
+    }
+  });
   renderProjects();
   renderSettings();
 })();

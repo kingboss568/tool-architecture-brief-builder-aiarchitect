@@ -122,7 +122,9 @@ function calculatorTool() {
     .filter((rule) => !rule.if || Boolean(evaluate(rule.if, data)))
     .map((rule) => replaceTokens(rule.text, data));
   if (!rules.length) rules.push(config.engine?.defaultAdvice || "Inputs are within the expected planning range. Review assumptions before using the result.");
-  const html = `<div class="metric-grid">${outputs.map((output) => `<div><span>${escapeHtml(output.label)}</span><strong>${escapeHtml(formatOutput(output.value, output))}</strong></div>`).join("")}</div><ul class="clean-list">${rules.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
+  const meterOut = outputs.find((output) => output.meter);
+  const meterHtml = meterOut ? `<div class="meter"><i style="width:${Math.max(0, Math.min(100, Number(meterOut.value) || 0))}%"></i></div>` : "";
+  const html = `<div class="metric-grid">${outputs.map((output) => `<div><span>${escapeHtml(output.label)}</span><strong>${escapeHtml(formatOutput(output.value, output))}</strong></div>`).join("")}</div>${meterHtml}<ul class="clean-list">${rules.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
   const exportText = `${config.title}\n${outputs.map((output) => `${output.label}: ${formatOutput(output.value, output)}`).join("\n")}\n\nRecommendations\n- ${rules.join("\n- ")}`;
   return resultShell(`${outputs.length} calculated outputs ready.`, html, exportText);
 }
@@ -233,6 +235,19 @@ function contrastTool() {
   return resultShell(`Contrast ratio: <strong>${ratio.toFixed(2)}:1</strong>`, html, `Contrast ratio: ${ratio.toFixed(2)}:1\nNormal text: ${normal}\nLarge text: ${large}`);
 }
 
+function converterTool() {
+  const data = inputs();
+  const value = Number(data.value || 0);
+  const units = config.engine?.units || {};
+  const from = data.from || Object.keys(units)[0];
+  const base = value * (units[from] || 1);
+  const rows = Object.keys(units).map((unit) => ({ unit, value: base / (units[unit] || 1) }));
+  const html = `<div class="result-summary">${escapeHtml(formatNumber(value, 4))} ${escapeHtml(from)} converts to:</div><div class="table-wrap"><table><thead><tr><th>Unit</th><th>Value</th></tr></thead><tbody>${rows.map((row) => `<tr><td>${escapeHtml(row.unit)}</td><td>${escapeHtml(formatNumber(row.value, 4))}</td></tr>`).join("")}</tbody></table></div>`;
+  const exportText = rows.map((row) => `${row.unit}: ${formatNumber(row.value, 4)}`).join("\n");
+  window.lastExportText = exportText;
+  return `<div class="result-body">${html}</div>`;
+}
+
 function renderResult() {
   const map = {
     calculator: calculatorTool,
@@ -242,7 +257,8 @@ function renderResult() {
     checklist: checklistTool,
     matrix: matrixTool,
     prompt: promptTool,
-    contrast: contrastTool
+    contrast: contrastTool,
+    converter: converterTool
   };
   qs("#toolResult").innerHTML = (map[config.kind] || builderTool)();
 }
@@ -271,13 +287,15 @@ async function copyExport() {
 }
 
 function boot() {
+  if (!qs("#toolFields")) return;
   initState();
   renderForm();
   renderResult();
   renderStaticContent();
   qs("#toolFields").addEventListener("input", updateFromEvent);
   qs("#toolFields").addEventListener("change", updateFromEvent);
-  qs("#copyExport").addEventListener("click", copyExport);
+  const copyBtn = qs("#copyExport");
+  if (copyBtn) copyBtn.addEventListener("click", copyExport);
 }
 
 boot();
