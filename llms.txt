@@ -1,0 +1,45 @@
+Architecture Brief Builder
+
+Architecture Brief Builder is a practical ai lab workspace for prompt lead teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://brief.ai-architect.com/
+- https://brief.ai-architect.com/tool/
+- https://brief.ai-architect.com/workspace/
+- https://brief.ai-architect.com/reports/
+- https://brief.ai-architect.com/guides/
+- https://brief.ai-architect.com/library/
+- https://brief.ai-architect.com/templates/
+- https://brief.ai-architect.com/compare/
+- https://brief.ai-architect.com/checklists/
+- https://brief.ai-architect.com/integrations/
+- https://brief.ai-architect.com/settings/
+- https://brief.ai-architect.com/plans/
+- https://brief.ai-architect.com/faq/
+- https://brief.ai-architect.com/privacy/
+- https://brief.ai-architect.com/about/
+- https://brief.ai-architect.com/guides/estimate-token-spend-1/
+- https://brief.ai-architect.com/guides/draft-a-prompt-system-2/
+- https://brief.ai-architect.com/guides/compare-model-routes-3/
+- https://brief.ai-architect.com/guides/plan-batch-capacity-4/
+- https://brief.ai-architect.com/guides/audit-image-generation-costs-5/
+- https://brief.ai-architect.com/guides/export-a-workflow-brief-6/
+- https://brief.ai-architect.com/guides/estimate-token-spend-7/
+- https://brief.ai-architect.com/guides/draft-a-prompt-system-8/
+- https://brief.ai-architect.com/guides/compare-model-routes-9/
+- https://brief.ai-architect.com/guides/plan-batch-capacity-10/
+- https://brief.ai-architect.com/guides/audit-image-generation-costs-11/
+- https://brief.ai-architect.com/guides/export-a-workflow-brief-12/
+- https://brief.ai-architect.com/guides/estimate-token-spend-13/
+- https://brief.ai-architect.com/guides/draft-a-prompt-system-14/
+- https://brief.ai-architect.com/guides/compare-model-routes-15/
+- https://brief.ai-architect.com/guides/plan-batch-capacity-16/
+- https://brief.ai-architect.com/guides/audit-image-generation-costs-17/
+- https://brief.ai-architect.com/guides/export-a-workflow-brief-18/
+- https://brief.ai-architect.com/guides/estimate-token-spend-19/
+- https://brief.ai-architect.com/guides/draft-a-prompt-system-20/
+- https://brief.ai-architect.com/guides/compare-model-routes-21/
+- https://brief.ai-architect.com/guides/plan-batch-capacity-22/
+- https://brief.ai-architect.com/guides/audit-image-generation-costs-23/
+- https://brief.ai-architect.com/guides/export-a-workflow-brief-24/
+- https://brief.ai-architect.com/guides/estimate-token-spend-25/
